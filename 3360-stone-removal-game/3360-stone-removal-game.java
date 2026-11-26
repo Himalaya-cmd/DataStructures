@@ -13,7 +13,6 @@ class Solution {
                 else return false;
             }
             temp--;
-            IO.println(n);
         }
         if(chance==1)return true;
         return false;
