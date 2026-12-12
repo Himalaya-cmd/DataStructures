@@ -1,24 +1,21 @@
 class Solution {
     public boolean isValid(String s) {
-        Stack<Character> stack = new Stack<>();
-        for (int i = 0; i < s.length(); i++) {
-            char current = s.charAt(i);
-            if (current == '(' || current == '{' || current == '[') {
-                stack.push(current);
-            }
-            else {
-                if (stack.isEmpty()) {
+        Stack<Character> st = new Stack<>();
+        for(int i=0;i<s.length();i++){
+            char ct = s.charAt(i);
+            if(ct=='(' || ct=='{' || ct=='[')st.push(ct);
+            else{
+                if(st.isEmpty())return false;
+                char temp = st.pop();
+                if(!checkmaro(temp,ct)){
                     return false;
                 }
-                char top = stack.peek();
-                if ((current == ')' && top != '(') ||
-                    (current == '}' && top != '{') ||
-                    (current == ']' && top != '[')) {
-                    return false;
-                }
-                stack.pop();
             }
         }
-        return stack.isEmpty();
+        return st.isEmpty();
+    }
+    boolean checkmaro(char ct, char temp){
+        if((ct=='(' && temp==')') || (ct=='{' && temp=='}') || (ct=='[' && temp==']'))return true;
+        return false;
     }
 }
