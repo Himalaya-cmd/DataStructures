@@ -1,21 +1,18 @@
 class Solution {
-    public int[] dailyTemperatures(int[] temp) {
-        int n = temp.length;
+    public int[] dailyTemperatures(int[] arr) {
+        int n = arr.length;
+        int[] ans = new int[n];
         Stack<Integer> st = new Stack<>();
-        int[] nge = new int[n];
-        for(int i=n-1;i>=0;i--){
-            while(!st.isEmpty() && temp[st.peek()]<=temp[i]){
+        for(int i=n-1;i>=0;i--) {
+            while(!st.isEmpty() && arr[i]>=arr[st.peek()]){
                 st.pop();
             }
-            if(st.isEmpty())nge[i] = 0;
-            else nge[i] = st.peek();
+            if(st.isEmpty()){
+                ans[i] = 0;
+            }else{
+                ans[i] = st.peek()-i;
+            }
             st.push(i);
-        }
-        // System.out.println(Arrays.toString(nge));
-        int[] ans = new int[n];
-        for(int i=0;i<n;i++){
-            ans[i] = nge[i]-i;
-            if(ans[i]<0)ans[i]=0;
         }
         return ans;
     }
