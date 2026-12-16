@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Himalaya-cmd/DataStructures/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Himalaya-cmd/DataStructures/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Himalaya-cmd/DataStructures/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/Himalaya-cmd/DataStructures/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Himalaya-cmd/DataStructures/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Himalaya-cmd/DataStructures/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Himalaya-cmd/DataStructures/tree/master/0205-isomorphic-strings) |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Himalaya-cmd/DataStructures/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/Himalaya-cmd/DataStructures/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/Himalaya-cmd/DataStructures/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/Himalaya-cmd/DataStructures/tree/master/0304-range-sum-query-2d-immutable) |
@@ -411,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Himalaya-cmd/DataStructures/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Himalaya-cmd/DataStructures/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Himalaya-cmd/DataStructures/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/Himalaya-cmd/DataStructures/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/Himalaya-cmd/DataStructures/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Himalaya-cmd/DataStructures/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Himalaya-cmd/DataStructures/tree/master/0876-middle-of-the-linked-list) |
@@ -450,4 +453,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Himalaya-cmd/DataStructures/tree/master/0204-count-primes) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Himalaya-cmd/DataStructures/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
