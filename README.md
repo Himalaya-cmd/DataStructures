@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Himalaya-cmd/DataStructures/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Himalaya-cmd/DataStructures/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Himalaya-cmd/DataStructures/tree/master/0036-valid-sudoku) |
+| [0039-combination-sum](https://github.com/Himalaya-cmd/DataStructures/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/Himalaya-cmd/DataStructures/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Himalaya-cmd/DataStructures/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Himalaya-cmd/DataStructures/tree/master/0046-permutations) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Himalaya-cmd/DataStructures/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Himalaya-cmd/DataStructures/tree/master/0022-generate-parentheses) |
+| [0039-combination-sum](https://github.com/Himalaya-cmd/DataStructures/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Himalaya-cmd/DataStructures/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Himalaya-cmd/DataStructures/tree/master/0078-subsets) |
 | [0301-remove-invalid-parentheses](https://github.com/Himalaya-cmd/DataStructures/tree/master/0301-remove-invalid-parentheses) |
