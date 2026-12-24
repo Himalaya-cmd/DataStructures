@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Himalaya-cmd/DataStructures/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Himalaya-cmd/DataStructures/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Himalaya-cmd/DataStructures/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Himalaya-cmd/DataStructures/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Himalaya-cmd/DataStructures/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/Himalaya-cmd/DataStructures/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Himalaya-cmd/DataStructures/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Himalaya-cmd/DataStructures/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Himalaya-cmd/DataStructures/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Himalaya-cmd/DataStructures/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/Himalaya-cmd/DataStructures/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Himalaya-cmd/DataStructures/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Himalaya-cmd/DataStructures/tree/master/0131-palindrome-partitioning) |
 | [0205-isomorphic-strings](https://github.com/Himalaya-cmd/DataStructures/tree/master/0205-isomorphic-strings) |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Himalaya-cmd/DataStructures/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/Himalaya-cmd/DataStructures/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Himalaya-cmd/DataStructures/tree/master/0054-spiral-matrix) |
+| [0079-word-search](https://github.com/Himalaya-cmd/DataStructures/tree/master/0079-word-search) |
 | [0304-range-sum-query-2d-immutable](https://github.com/Himalaya-cmd/DataStructures/tree/master/0304-range-sum-query-2d-immutable) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Himalaya-cmd/DataStructures/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Backtracking
@@ -279,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Himalaya-cmd/DataStructures/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Himalaya-cmd/DataStructures/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Himalaya-cmd/DataStructures/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Himalaya-cmd/DataStructures/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Himalaya-cmd/DataStructures/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Himalaya-cmd/DataStructures/tree/master/0131-palindrome-partitioning) |
 | [0301-remove-invalid-parentheses](https://github.com/Himalaya-cmd/DataStructures/tree/master/0301-remove-invalid-parentheses) |
@@ -496,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Himalaya-cmd/DataStructures/tree/master/0079-word-search) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Himalaya-cmd/DataStructures/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Himalaya-cmd/DataStructures/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Himalaya-cmd/DataStructures/tree/master/0145-binary-tree-postorder-traversal) |
