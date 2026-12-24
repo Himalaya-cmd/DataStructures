@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Himalaya-cmd/DataStructures/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Himalaya-cmd/DataStructures/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Himalaya-cmd/DataStructures/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0131-palindrome-partitioning](https://github.com/Himalaya-cmd/DataStructures/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/Himalaya-cmd/DataStructures/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/Himalaya-cmd/DataStructures/tree/master/0300-longest-increasing-subsequence) |
 | [0338-counting-bits](https://github.com/Himalaya-cmd/DataStructures/tree/master/0338-counting-bits) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Himalaya-cmd/DataStructures/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Himalaya-cmd/DataStructures/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Himalaya-cmd/DataStructures/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/Himalaya-cmd/DataStructures/tree/master/0131-palindrome-partitioning) |
 | [0205-isomorphic-strings](https://github.com/Himalaya-cmd/DataStructures/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Himalaya-cmd/DataStructures/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/Himalaya-cmd/DataStructures/tree/master/0301-remove-invalid-parentheses) |
@@ -278,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Himalaya-cmd/DataStructures/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Himalaya-cmd/DataStructures/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Himalaya-cmd/DataStructures/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/Himalaya-cmd/DataStructures/tree/master/0131-palindrome-partitioning) |
 | [0301-remove-invalid-parentheses](https://github.com/Himalaya-cmd/DataStructures/tree/master/0301-remove-invalid-parentheses) |
 ## Greedy
 |  |
